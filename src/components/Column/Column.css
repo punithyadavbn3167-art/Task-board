@@ -1,0 +1,42 @@
+.column {
+  background: #f0f4f8;
+  padding: 15px;
+  width: 320px;
+  min-height: 450px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.column:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+h3 {
+  text-align: center;
+  margin-bottom: 12px;
+  color: #333;
+}
+.add-task-btn {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.add-task-btn:hover {
+  background: #4338ca;
+  transform: scale(1.05);
+}
+
+.app.dark .add-task-btn {
+  background: #555;
+  color: #f0f0f0;
+}

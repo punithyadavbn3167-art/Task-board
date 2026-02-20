@@ -1,0 +1,29 @@
+export const taskReducer = (state, action) => {
+  switch (action.type) {
+    case "ADD_TASK":
+      return [...state, action.payload];
+
+    case "MOVE_TASK":
+      return state.map((task) =>
+        task.id === action.payload.id
+          ? { ...task, status: action.payload.status }
+          : task
+      );
+
+    case "EDIT_TASK":
+      return state.map((task) =>
+        task.id === action.payload.id
+          ? { ...task, title: action.payload.title, description: action.payload.description }
+          : task
+      );
+
+    case "DELETE_TASK":
+      return state.filter((task) => task.id !== action.payload);
+
+    case "SET_TASKS":
+      return action.payload;
+
+    default:
+      return state;
+  }
+};

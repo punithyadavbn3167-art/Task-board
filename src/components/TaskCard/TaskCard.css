@@ -1,0 +1,70 @@
+/* ---------- Task Buttons ---------- */
+.task-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.task-buttons button {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.task-buttons button:hover {
+  transform: scale(1.05);
+}
+
+/* Edit Form */
+.edit-form input,
+.edit-form textarea {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.edit-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.edit-buttons button {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-buttons button:hover {
+  transform: scale(1.05);
+}
+
+/* Dark Mode */
+.app.dark .task-buttons button,
+.app.dark .edit-buttons button {
+  background: #555;
+  color: #f0f0f0;
+}
+
+.app.dark .edit-form input,
+.app.dark .edit-form textarea {
+  background: #555;
+  color: #f0f0f0;
+  border: 1px solid #777;
+}
